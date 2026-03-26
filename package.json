@@ -1,5 +1,5 @@
 {
-  "name": "@editorjs/image",
+  "name": "@ligafacens/editorjs-image",
   "version": "2.10.3",
   "keywords": [
     "codex editor",
@@ -9,13 +9,16 @@
   ],
   "description": "Image Tool for Editor.js",
   "license": "MIT",
-  "repository": "https://github.com/editor-js/image",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ligafacens/liga.lib.typescript.editorjs-image.git"
+  },
   "files": [
     "dist"
   ],
   "main": "./dist/image.umd.js",
   "module": "./dist/image.mjs",
-  "types": "dist/index.d.ts",
+  "types": "./dist/index.d.ts",
   "exports": {
     ".": {
       "import": "./dist/image.mjs",
@@ -23,12 +26,15 @@
       "types": "./dist/index.d.ts"
     }
   },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
   "scripts": {
     "dev": "concurrently \"vite\" \"node ./dev/server.js\"",
     "build": "vite build",
-    "lint": "eslint",
-    "lint:errors": "eslint --quiet",
-    "lint:fix": "eslint --fix",
+    "lint": "eslint .",
+    "lint:errors": "eslint . --quiet",
+    "lint:fix": "eslint . --fix",
     "prepare": "vite build"
   },
   "author": {
