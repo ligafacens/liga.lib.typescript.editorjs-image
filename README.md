@@ -4,6 +4,11 @@
 
 Image Block for the [Editor.js](https://editorjs.io).
 
+This is a forked repo from the [Editor.js Image Tool](https://github.com/editor-js/image).
+Originally created to accommodate LIGA changes that were not merged yet in the source tool.
+
+- Changes: added the lazy loading image behavior
+
 ![](https://capella.pics/63a03d04-3816-45b2-87b2-d85e556f0066.jpg)
 
 ## Features
